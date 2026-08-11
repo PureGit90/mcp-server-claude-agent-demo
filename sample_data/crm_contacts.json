@@ -1,0 +1,34 @@
+[
+  {
+    "email": "jordan@northwindtraders.com",
+    "name": "Jordan Reyes",
+    "company": "Northwind Traders",
+    "owner": "Dana Ruiz",
+    "deal_stage": "proposal sent",
+    "last_contacted_days_ago": 4
+  },
+  {
+    "email": "casey@bluepeaklogistics.com",
+    "name": "Casey Whitfield",
+    "company": "Bluepeak Logistics",
+    "owner": "Marcus Chen",
+    "deal_stage": "demo scheduled",
+    "last_contacted_days_ago": 1
+  },
+  {
+    "email": "riley@solacemedia.io",
+    "name": "Riley Okafor",
+    "company": "Solace Media",
+    "owner": "unassigned",
+    "deal_stage": "stale",
+    "last_contacted_days_ago": 38
+  },
+  {
+    "email": "morgan@astersupplyco.com",
+    "name": "Morgan Delgado",
+    "company": "Aster Supply Co.",
+    "owner": "Priya Anand",
+    "deal_stage": "won",
+    "last_contacted_days_ago": 12
+  }
+]

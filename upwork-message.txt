@@ -1,0 +1,11 @@
+Repo: https://github.com/PureGit90/mcp-server-claude-agent-demo
+
+Built a working MCP server for this: three tools a Claude agent can call. One looks up a CRM contact, one logs an action back with a real write you can read back afterward, and one audits a prompt for token waste and flags what's actually costing you money per call. That last one is built around exactly what you described, catching bloated system prompts before they hit production instead of after.
+
+The repo includes the server itself plus a browser view that reads the live tool schemas straight off the running server, so what you see is the actual definition Claude would get, not a hand-typed copy of it.
+
+I've built a few of these tool-calling setups before, wiring Claude agents into CRMs and internal APIs, and the interesting part is always the same: knowing which piece should be a tool call and which should just be plain code.
+
+Stack: Python, the official mcp SDK over stdio, Anthropic API for live token counts when a key's present.
+
+Want me to point lookup_crm_contact at your actual CRM instead of the sample data?
