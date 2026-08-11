@@ -1,4 +1,4 @@
-Repo: https://github.com/PureGit90/mcp-server-claude-agent-demo
+Live demo: https://mcp-server-claude-agent-demo-5ijwe5q5bns22wavhacxqc.streamlit.app/ (code: https://github.com/PureGit90/mcp-server-claude-agent-demo)
 
 Built a working MCP server for this: three tools a Claude agent can call. One looks up a CRM contact, one logs an action back with a real write you can read back afterward, and one audits a prompt for token waste and flags what's actually costing you money per call. That last one is built around exactly what you described, catching bloated system prompts before they hit production instead of after.
 

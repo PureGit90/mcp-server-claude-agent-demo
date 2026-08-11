@@ -2,7 +2,8 @@
 
 ### 1. DEMO LINK
 
-**[Live repo: https://github.com/PureGit90/mcp-server-claude-agent-demo]**
+**Live demo: https://mcp-server-claude-agent-demo-5ijwe5q5bns22wavhacxqc.streamlit.app/**
+Repo: https://github.com/PureGit90/mcp-server-claude-agent-demo
 A working MCP server with 3 tools, plus a browser view so you can try each tool without
 setting up Claude Desktop first.
 
